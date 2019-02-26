@@ -1,6 +1,7 @@
 Brand New [Nuday Networks](https://nuday.com/ppc-carrier-neutral-data-center-in-toronto-canada/) in Markham, Designed by Racon Datacentres Engineering firm and built Completed in 2015.
 
 It has 0-minute infrastructural downtime since operation started. Slab-to-Slab cement walls, 2’ raised floor and under-raised floor cabling is some of the key features of the datacenter.
+![](https://nuday.com/wp-content/uploads/2014/11/colocation-racks-toronto.jpg)
 
 The datacenter has customer lounge and workspace, truck level loading dock, side maintenance entry and 2 level of security authentication to enter the datacenter floor. The Amber datacenter is built with Tier 2 specifications.
 
